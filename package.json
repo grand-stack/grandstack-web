@@ -36,5 +36,8 @@
     "vite": "8.4.1",
     "vitest": "5.1.2"
   },
-  "private": true
+  "private": true,
+  "overrides": {
+    "minimatch": "11.0.10"
+  }
 }
